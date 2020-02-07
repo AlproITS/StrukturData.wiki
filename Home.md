@@ -39,7 +39,7 @@ Berikut jadwal untuk rangkaian kegiatan Sesi Lab dan Praktikum Struktur Data 202
 - AVL Tree
 - Operasi pada AVL Tree
 
-### Modul 4: C++ Standard-Template Library
+### Modul 4: C++ Standard-Template Library dan Pengenalan Graf
 
 - Melangkah menuju C++
 - Standard-Template Library Container
@@ -53,8 +53,10 @@ Berikut jadwal untuk rangkaian kegiatan Sesi Lab dan Praktikum Struktur Data 202
     + std::priority_queue
     + std::set
     + std::map
+- Pengenalan Graf
+- Representasi Graf
 
-**Materi Tambahan Tentang C++ (Gak perlu dijelasin)**
+**Materi Tambahan Tentang C++ (PENGAYAAN)**
 - std::bitset
 - Useful Library **`<algorithm>`**
     + std::sort
@@ -64,10 +66,8 @@ Berikut jadwal untuk rangkaian kegiatan Sesi Lab dan Praktikum Struktur Data 202
 - Keyword **`auto`**
 - C++ Lambda-Function
 
-### Modul 5: Graf dan Aplikasi Graf
+### Modul 5: Aplikasi Graf
 
-- Pengenalan Graf
-- Representasi Graf
 - Traversal pada Graf
     + Breadth-First Search
     + Depth-First Search
