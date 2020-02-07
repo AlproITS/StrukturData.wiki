@@ -33,7 +33,7 @@ Berikut tabel perbandingan antara Static Array dengan Dynamic Array.
 Ukurannya tetap.|Ukuran dapat berubah sesuai dengan banyaknya data.
 Sangat efisien dalam segi waktu, tidak melibatkan realokasi memori.|Sedikit kurang efisien dalam segi waktu dibandingkan Static Array karena memerlukan alokasi-realokasi memori pada saat run-time.
 Bagus digunakan apabila ukuran data diketahui dan tetap.|Bagus digunakan apabila ukuran data tidak tetap.
-Sangat mungkin wasting memori|Kecil kemungkinan wasting memori
+Sangat mungkin wasting memori|Kecil kemungkinan wasting memori apabila diimplementasikan dengan benar
 
 ## Operasi Dasar
 
@@ -48,6 +48,8 @@ Secara umum, Dynamic Array mendukung operasi-operasi dasar seperti berikut.
 - **isEmpty** – memeriksa apakah array kosong atau tidak.
 
 ## Implementasi ADT: **`DynamicArray`**
+
+[**Implementasi Lengkap `DynamicArray` dapat dilihat github**](https://github.com/AlproITS/StrukturData/)
 
 Implementasi Dynamic Array akan dibawa ke Abstract Data Type dengan nama yang sama, yakni **`DynamicArray`** yang menyimpan tipe data **`int`**. Kapasitas awal array adalah 2 dengan faktor pertumbuhan 2 kali lipat.
 
@@ -76,6 +78,8 @@ getAt|O(1)
 
 - ### isEmpty
 
+    Untuk memeriksa apakah Array kosong, cukup dengan memeriksa `_size` (ukurannya) apakah bernilai 0.
+
     ```c
     bool dArray_isEmpty(DynamicArray *darray) {
         return (darray->_size == 0);
@@ -83,6 +87,21 @@ getAt|O(1)
     ```
 
 - ### pushBack
+
+    Terdapat dua kasus pada saat melakukan **pushBack**, yakni.
+
+    **Kasus 1: kapasitas array masih cukup**
+
+    + Cukup dengan memasukkan data pada index selanjutnya.
+
+    **Kasus 2: kapasitas array sudah penuh**
+
+    + Jika kapasitas array sudah penuh, maka perlu dibuat array baru.
+    + Alokasikan array baru dengan ukuran dua kali dari kapasitas semula.
+    + Salin semua data pada array lama ke array baru.
+    + Referensikan array yang sekarang ke array baru.
+    + Hapus array yang lama.
+    + Masukkan data baru pada index selanjutnya.
 
     ```c
     void dArray_pushBack(DynamicArray *darray, int value)
@@ -105,6 +124,8 @@ getAt|O(1)
 
 - ### popBack
 
+    Melakukan **popBack** cukup dengan menurunkan ukuran dari array, sehingga index yang diakses tidak akan melebihi size. Pastikan saat melakukan **popBack**, array tidak kosong.
+
     ```c
     void dArray_popBack(DynamicArray *darray) {
         if (!dArray_isEmpty(darray)) darray->_size--;
@@ -113,6 +134,8 @@ getAt|O(1)
     ```
 
 - ### back
+
+    Untuk mendapatkan data paling belakang, sangat sederhana, yakni ambil nilai index **size**-1 pada array.
 
     ```c
     int dArray_back(DynamicArray *darray) {
@@ -124,6 +147,8 @@ getAt|O(1)
 
 - ### front
 
+    Untuk mendapatkan data paling depan, cukup dengan mengambil data pada indeks 0 pada array.
+
     ```c
     int dArray_front(DynamicArray *darray) {
         if (!dArray_isEmpty(darray))
@@ -133,6 +158,10 @@ getAt|O(1)
     ```
 
 - ### setAt
+
+    Operasi **setAt** dapat dilakukan dengan sangat mudah yakni cukup ubah nilai pada indeks yang diinginkan.
+
+    > Selain itu, lakukanlah validasi apakah indeks yang diinputkan sesuai.
 
     ```c
     void dArray_setAt(
@@ -148,6 +177,10 @@ getAt|O(1)
     ```
 
 - ### getAt
+
+    Operasi **getAt** dapat dilakukan dengan sangat mudah yakni cukup ubah menggunakan indeks yang diinginkan pada array.
+
+    > Selain itu, lakukanlah validasi apakah indeks yang diinputkan sesuai dan array memang tidak kosong.
 
     ```c
     int dArray_getAt(DynamicArray *darray, unsigned index)

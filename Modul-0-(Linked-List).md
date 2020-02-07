@@ -58,19 +58,28 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
     ![](img/m0-9.png)
 
-- **remove(x)** - untuk menghapus data tertentu pertama pada list.
+- **remove(x)** - untuk menghapus data x yang pertama muncul pada list.
 
     ![](img/m0-10.png)
 
 
 ## Variasi Linked List
 
-### Singly-Linked List
+- ### Singly-Linked List
 
-### Doubly-Linked List
+    Node dalam **Singly-Linked List** hanya menyimpan referensi/link kepada node selanjutnya saja. Biasanya referensi ini direpresentasikan oleh variabel **`next`**.
 
+    ![](img/m0-13.png)
+
+- ### Doubly-Linked List
+
+    Pada **Doubly-Linked List**, setiap node mempunyai dua referensi/link, yakni link yang mengarah ke node selanjutnya dan node sebelumnya. Dua referensi/link ini biasa disebut dengan **`next`** dan **`prev`** (previous).
+
+    ![](img/m0-12.png)
 
 ## Implementasi ADT: **`SinglyList`**
+
+[**Implementasi Lengkap `SinglyList` dapat dilihat github**](https://github.com/AlproITS/StrukturData/)
 
 Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Linked List** yang menyimpan tipe data int. Representasi akan dibawa ke dalam bentuk Abstract Data Type (ADT) yang nantinya akan menjadi tipe data baru bernama SinglyList.
 
@@ -93,6 +102,10 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### Representasi Node
 
+    Node direprsentasikan oleh **`struct`** bernama `SListNode` yang menyimpan variabel `data` bertipe `int` dan referensi kepada node selanjutnya `next`.
+    
+    ![](img/m0-13.png)
+
     ```c
     typedef struct snode_t {
         int data;
@@ -111,6 +124,8 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### isEmpty
 
+    Untuk memeriksa apakah list kosong, cukup dengan memeriksa apakah **`head`** dari list tersebut bernilai `NULL` atau tidak.
+
     ```c
     bool slist_isEmpty(SinglyList *list) {
         return (list->_head == NULL);
@@ -118,6 +133,12 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     ```
 
 - ### pushBack
+
+    Secara umum langkah-langkah untuk melakukan **pushBack** adalah sebagai berikut.
+
+    + Buat node baru
+    + Jika list kosong, maka sudah jelas bahwa **`head`**-nya adalah node baru tadi.
+    + Jika tidak kosong, telusuri hingga paling belakang, kemudian node paling belakang diarahkan kepada node baru. Penelusuran dilakukan dengan bantuan variabel temporary **`temp`**.
 
     ```c
     void slist_pushBack(SinglyList *list, int value)
@@ -142,6 +163,14 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### pushFront
 
+    Untuk melakukan **pushFront**, langkah-langkahnya adalah sebagai berikut.
+
+    + Buat node baru.
+    + Jika list kosong, jadikan node baru sebagai **`head`**.
+    + Jika tidak kosong, maka jelas bahwa **`next`** dari node baru adalah **`head`**.
+    + Jangan lupa untuk mengatur **`next`** dengan benar.
+
+
     ```c
     void slist_pushFront(SinglyList *list, int value) 
     {
@@ -158,6 +187,23 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     ```
 
 - ### insertAt
+
+    Operasi **inserAt** mempunyai proses yang cukup rumit. Terdapat beberapa kasus yang harus diperhatikan.
+
+    **Kasus 1: index 0**
+
+    + Cukup melakukan **pushFront** dan selesai.
+
+    **Kasus 2: index berada di akhir**
+
+    + Cukup melakukan **pushBack** dan selesai.
+
+    **Kasus 3: index berada di tengah**
+
+    + Buat node baru.
+    + Dengan bantuan variabel **`temp`**, lakukan penelusuran hingga mencapai posisi node berada pada `index`-1.
+    + Arahkan **`next`** dari node baru menuju node selanjutnya dari node terakhir hasil penelusuran.
+    + Sambungkan node hasil penelusuran menuju node baru.
 
     ```c
     void slist_insertAt(SinglyList *list, int index, int value)
@@ -190,6 +236,8 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### back
 
+    Cukup dengan menelusuri hingga paling akhir dan return nilainya.
+
     ```c
     int slist_back(SinglyList *list)
     {
@@ -205,6 +253,8 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### front
 
+    Manfaatkan nilai data dari **`head`**.
+
     ```c
     int slist_front(SinglyList *list)
     {
@@ -216,6 +266,11 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     ```
 
 - ### getAt
+
+    Untuk melakukan operasi **getAt**, caranya cukup mudah, yakni:
+
+    + Lakukan penelusuran dengan mencatat index penelusurannya.
+    + Ketika sudah mencapai index yang diinginkan, maka return nilai data yang ada pada node tersebut.
 
     ```c
     int slist_getAt(SinglyList *list, int index)
@@ -234,6 +289,13 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     ```
 
 - ### popBack
+
+    Untuk melakukan operasi **popBack**, dapat dilakukan dengan:
+
+    + Melakukan penelusuran dengan bantuan dua node, yakni **`nextNode`** (node selanjutnya) dan **`currNode`** (node sekarang).
+    + Lakukan penelusuran hingga akhir.
+    + Saat sampai akhir, hilangkan referensi dari node sekarang (`currNode`).
+    + Hapus node selanjutnya (`nextNode`).
 
     ```c
     void slist_popBack(SinglyList *list)
@@ -255,6 +317,12 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### popFront
 
+    Operasi **popFront** dapat dilakukan dengan :
+
+    + Tampung `head` pada variabel `temp` (temporary).
+    + Mengganti **`head`** dengan referensi/next dari `head`.
+    + Menghapus node `temp`.
+
     ```c
     void slist_popFront(SinglyList *list)
     {
@@ -269,7 +337,44 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
 
 - ### remove(x)
 
+    Untuk operasi **remove(x)**, yakni menghapus data x yang pertama kali ditemukan, dapat dilakukan dengan cara berikut.
+
+    **Kasus 1: data yang dihapus dijumpai di depan**
+
+    + Cukup melakukan **popFront** dan selesai.
+
+    **Kasus 2: data yang dihapus dijumpai tidak di depan**
+
+    + Lakukan penelusuran dengan memeriksa apakah data pada node penelusuran sama dengan data yang hendak dihapus. Pada saat penelusuran, catat node sebelumnya (**`prev`**) dan node sekarang (**`temp`**).
+    + Ketika menemukan datanya, berhenti.
+    + Sambungkan node **`prev`** dengan `next` dari node sekarang.
+    + Hapus node sekarang (`temp`).
+
+    **Kasus 3: data tidak dijumpai**
+
+    + Pada saat berhenti melakukan penelusuran, periksa apakah node bernilai **`NULL`**. Jika bernilai `NULL`, maka dapat dipastikan data tidak ditemukan.
+
     ```c
-    /* BELUM ADA HEHE */
+    void slist_remove(SinglyList *list, int value)
+    {
+        if (!slist_isEmpty(list)) {
+            SListNode *temp, *prev;
+            temp = list->_head;
+
+            if (temp->data == value) {
+                slist_popFront(list);
+                return;
+            }
+            while (temp != NULL && temp->data != value) {
+                prev = temp;
+                temp = temp->next;
+            }
+
+            if (temp == NULL) return;
+            prev->next = temp->next;
+            free(temp);
+            list->_size--;
+        }
+    }
     ```
 

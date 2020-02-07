@@ -75,7 +75,5 @@ void dArray_removeAt(Dynamic *darray, unsigned index);
 
 Modifikasilah kode Dynamic Array dan Linked List (SinglyList) yang ada pada github agar menyimpan tipe **string** (asumsikan panjang string maks. adalah 100 karakter).
 
-## Soal 4
-
 
 

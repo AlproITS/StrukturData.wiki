@@ -2,10 +2,6 @@
 
 **Modul Struktur Data** ini ditulis oleh tim asisten struktur data sebagai penunjang kegiatan Sesi Lab dan Praktikum mata kuliah Struktur Data 2020 - Teknik Informatika ITS.
 
-Berikut jadwal untuk rangkaian kegiatan Sesi Lab dan Praktikum Struktur Data 2020:
-
-> Klik disini untuk memperbesar
-
 ## Daftar Modul dan Materi
 
 ### Modul 0: Struktur Data, Dynamic Array dan Linked List
@@ -43,16 +39,16 @@ Berikut jadwal untuk rangkaian kegiatan Sesi Lab dan Praktikum Struktur Data 202
 
 - Melangkah menuju C++
 - Standard-Template Library Container
-    + std::array
-    + std::vector
-    + std::list
-    + std::forward_list
-    + std::stack
-    + std::queue
-    + std::deque
-    + std::priority_queue
-    + std::set
-    + std::map
+    + `std::array`
+    + `std::vector`
+    + `std::list`
+    + `std::forward_list`
+    + `std::stack`
+    + `std::queue`
+    + `std::deque`
+    + `std::priority_queue`
+    + `std::set`
+    + `std::map`
 - Pengenalan Graf
 - Representasi Graf
 
