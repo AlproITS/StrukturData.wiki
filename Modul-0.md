@@ -60,4 +60,4 @@ O(N<sup>2</sup>)|Quadratic Time|Contohnya pada Bubble-Sort.
 O(2<sup>N</sup>)|Exponential Time|Mencari seluruh subset dari sebuah set memerlukan waktu 2<sup>N</sup>.
 O(N!)|Factorial Time|Mencari seluruh permutasi dari sebuah string dengan panjang N.
 
-[**Lanjut ke Dynamic Array >**](https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0-(Dynamic-Array))
+[**Lanjut ke Dynamic Array >**](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))

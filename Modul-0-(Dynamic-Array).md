@@ -194,4 +194,4 @@ getAt|O(1)
     }
     ```
 
-[**Lanjut ke Linked List >**](https://github.com/bayulaxana/data_structure_implementation/wiki/Modul-0-(Linked-List))
+[**Lanjut ke Linked List >**](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List))
