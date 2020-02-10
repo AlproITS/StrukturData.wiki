@@ -293,6 +293,7 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     Untuk melakukan operasi **popBack**, dapat dilakukan dengan:
 
     + Melakukan penelusuran dengan bantuan dua node, yakni **`nextNode`** (node selanjutnya) dan **`currNode`** (node sekarang).
+    + Jika `next` dari **`currNode`** kosong, maka artinya jumlah data hanya satu. Hapus langsung node tersebut.
     + Lakukan penelusuran hingga akhir.
     + Saat sampai akhir, hilangkan referensi dari node sekarang (`currNode`).
     + Hapus node selanjutnya (`nextNode`).
@@ -303,6 +304,12 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
         if (!slist_isEmpty(list)) {
             SListNode *nextNode = list->_head->next;
             SListNode *currNode = list->_head;
+
+            if (currNode->next == NULL) {
+                free(currNode);
+                list->_head = NULL;
+                return;
+            }
 
             while (nextNode->next != NULL) {
                 currNode = nextNode;
