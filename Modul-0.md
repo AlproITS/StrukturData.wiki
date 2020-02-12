@@ -46,7 +46,7 @@ Pada umumnya, struktur data dibedakan berdasarkan bentuk penyimpanannya. Struktu
 
 # Notasi "Big-O"
 
-Kompleksitas dari sebuah algoritma dapat dihitung dengan berbagai faktor. Untuk saat ini, kita hanya akan membatasinya dengan melihat kompleksitas dari sebuah algoritma melalui waktu yang dibutuhkan (_runtime_). Notasi yang umum digunakan untuk mengukur waktu (_runtime_) adalah “Big-O”. Faktor penentunya adalah banyaknya data/input yang biasa dinotasikan dengan 𝑁. Notasi “Big-O” disini melambangkan kompleksitas yang diukur berdasarkan kasus terburuk (worst-case) dari sebuah proses/algoritma.
+Kompleksitas dari sebuah algoritma dapat dihitung dengan berbagai faktor. Untuk saat ini, kita hanya akan membatasinya dengan melihat kompleksitas dari sebuah algoritma melalui waktu yang dibutuhkan (_runtime_). Notasi yang umum digunakan untuk mengukur waktu (_runtime_) adalah “Big-O”. Faktor penentunya adalah banyaknya data/input yang biasa dinotasikan dengan 𝑁.
 
 ## Contoh Umum
 

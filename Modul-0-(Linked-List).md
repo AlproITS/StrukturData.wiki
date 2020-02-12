@@ -81,7 +81,7 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
 ## Implementasi ADT: **`SinglyList`**
 
-[**Implementasi Lengkap `SinglyList` dapat dilihat github**](https://github.com/AlproITS/StrukturData/)
+[**Link Implementasi Lengkap `SinglyList` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
 
 Representasi dan Implementasi yang dijelaskan dalam modul ini adalah **Singly Linked List** yang menyimpan tipe data int. Representasi akan dibawa ke dalam bentuk Abstract Data Type (ADT) yang nantinya akan menjadi tipe data baru bernama SinglyList.
 
@@ -170,8 +170,6 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
     + Buat node baru.
     + Jika list kosong, jadikan node baru sebagai **`head`**.
     + Jika tidak kosong, maka jelas bahwa **`next`** dari node baru adalah **`head`**.
-    + Jangan lupa untuk mengatur **`next`** dengan benar.
-
 
     ```c
     void slist_pushFront(SinglyList *list, int value) 
@@ -179,10 +177,10 @@ isEmpty|Memeriksa apakah list kosong.|O(1)
         SListNode *newNode = (SListNode*) malloc(sizeof(SListNode));
         if (newNode) {
             list->_size++;
+            newNode->data = value;
+            
             if (slist_isEmpty(list)) newNode->next = NULL;
             else newNode->next = list->_head;
-            
-            newNode->data = value;
             list->_head = newNode;
         }
     }

@@ -49,7 +49,7 @@ Secara umum, Dynamic Array mendukung operasi-operasi dasar seperti berikut.
 
 ## Implementasi ADT: **`DynamicArray`**
 
-[**Implementasi Lengkap `DynamicArray` dapat dilihat github**](https://github.com/AlproITS/StrukturData/)
+[**Link Implementasi Lengkap `DynamicArray` dapat dilihat disini**](https://github.com/AlproITS/StrukturData/)
 
 Implementasi Dynamic Array akan dibawa ke Abstract Data Type dengan nama yang sama, yakni **`DynamicArray`** yang menyimpan tipe data **`int`**. Kapasitas awal array adalah 2 dengan faktor pertumbuhan 2 kali lipat.
 
