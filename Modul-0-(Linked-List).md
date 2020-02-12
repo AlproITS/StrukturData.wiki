@@ -77,6 +77,8 @@ Linked list dapat diilustrasikan sebagai kumpulan node yang saling terhubung sec
 
     ![](img/m0-12.png)
 
+![](img/memelist.jpg)
+
 ## Implementasi ADT: **`SinglyList`**
 
 [**Implementasi Lengkap `SinglyList` dapat dilihat github**](https://github.com/AlproITS/StrukturData/)
