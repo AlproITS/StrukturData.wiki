@@ -12,11 +12,46 @@
 
 ### Modul 1: Struktur Data Linear
 
+- Stack
+- Queue
+- Deque (Double-Ended Queue)
+- Priority Queue (L. List)
+
 ### Modul 2: Binary Search Tree
+
+- Pengenalan "Tree"
+- Binary Tree
+- Binary Search Tree
+- Traversal pada BST
+    + Inorder
+    + Preorder
+    + Postorder
 
 ### Modul 3: Self Balancing BST: AVL-Tree
 
+- Self-Balancing BST
+- Binary Tree Rotation
+- AVL Tree
+
 ### Modul 4: C++ Standard-Template Library dan Pengenalan Graf
 
+- Melangkah menuju C++
+- Standard-Template Library Container
+    + `std::array`
+    + `std::vector`
+    + `std::list`
+    + `std::stack`
+    + `std::queue`
+    + `std::deque`
+    + `std::priority_queue`
+    + `std::set`
+    + `std::map`
+- Pengenalan Graf
+- Traversal Graf
+
 ### Modul 5: Aplikasi Graf
+
+- Aplikasi DFS dan BFS
+- Minimum Spanning Tree
+- Shortest Path
 
