@@ -19,7 +19,15 @@ Deque (Double-ended Queue) merupakan struktur data linear yang mirip dengan doub
 - **popFront** - operasi untuk menghapus data yang berada pada paling depan.
 - **popBack** - operasi untuk menghapus data yang berada pada paling belakang.
 
+**Kompleksitas waktu** semua operasi dilakukan secara konstan O(1).
+
+## Aplikasi Deque
+
+Deque umumnya digunakan untuk menyelesaikan problem dengan karakteristik **Sliding Window**. Pada problem Sliding Window, kita perlu untuk menghapus data dari depan dan belakang queue. Contoh problem Sliding Window adalah mencari nilai maksimum dari seluruh subarray dengan size tertentu.
+
 ## Implementasi ADT: `Deque`
+
+[**Link Implementasi Lengkap `Deque` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
 
 ![](img/m1-3.png)
 

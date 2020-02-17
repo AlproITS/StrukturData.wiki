@@ -17,7 +17,18 @@ Priority Queue adalah salah satu variasi queue yang cukup unik, karena priority 
 - **pop** – untuk menghapus data yang berada pada top pqueue.
 - **top** – untuk memperoleh data yang berada pada top pqueue.
 
+## Aplikasi Priority Queue
+
+Priotiry Queue digunakan dalam menyelesaikan beberapa permasalahan sebagai berikut.
+
+1. Penjadwalan pada CPU
+2. Algoritma graph seperti Dijkstra shortest path dan Prim Minimum Spanning Tree menggunakan struktur data priority queue.
+3. Permasalahan pada queue yang melibatkan prioritas didalamnya.
+
+
 ## Implementasi ADT: `PriorityQueue`
+
+[**Link Implementasi Lengkap `PriorityQueue` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
 
 Implementasi yang disajikan disini adalah implementasi **Min-Priority Queue**, yakni memprioritaskan bilangan terkecil.
 

@@ -18,15 +18,17 @@ Stack adalah struktur data dinamis yang mengikuti prinsip **Last In First Out (L
 - **pop** – operasi untuk menghapus data pada tumpukan paling atas.
 - **top/peek** – untuk mendapatkan data pada tumpukan paling atas.
 
+## Aplikasi Stack
+
+Salah satu contoh penerapan Stack adalah bagaimana mengubah notasi infix menjadi postfix. **Notasi infix** adalah notasi yang biasa dibaca dan diselesaikan oleh manusia dalam persoalan matematika, contoh ‘x + y / (10 + z)’ namun komputer tidak dapat membedakan operator dan tanda kurung (parentheses) dengan mudah sehingga komputer akan mengubah notasi infix menjadi **postfix**, contoh ‘x y + 10 z + /’. Untuk  mengubah notasi infix menjadi postfix digunakanlah struktur data stack.
+
 ## Implementasi ADT: **`Stack`** (Linked List Based)
 
 [**Link Implementasi Lengkap `Stack` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
 
 Implentasi stack dapat dilakukan dengan menggunakan **Singly Linked List** dengan mengubah **head** pada Singly Linked List menjadi **Top**.
 
-**Kompleksitas waktu** pada stack adalah sebagai berikut.
-
-**TABLE**
+**Kompleksitas waktu** semua operasi pada stack dilakukan secara konstan O(1).
 
 - ### Representasi Node
 

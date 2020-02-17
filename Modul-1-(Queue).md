@@ -21,6 +21,12 @@ Penerapan queue biasa digunakan dalam BFS(Breadth-First-Search) graph transversa
 - **pop/dequeue** – operasi untuk menghapus data terdepan pada antrian.
 - **front** – untuk mendapatkan data terdepan pada antrian.
 
+**Kompleksitas waktu** semua operasi dilakukan secara konstan O(1).
+
+## Aplikasi Queue
+
+Queue biasa digunakan pada BFS (Breafth First Search) graph transersal yang nantinya akan dijelaskan pada modul selanjutnya. Contoh problem lain yang dapat diselesaikan dengan queue adalah melakukan generate binary number dari 1 hingga n. 
+
 ## Implementasi ADT: `Queue` (Linked List Based)
 
 [**Link Implementasi Lengkap `Queue` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
