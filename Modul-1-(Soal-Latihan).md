@@ -1,72 +1,72 @@
 # Soal Latihan
 
-## Soal 1
+- ## Soal 1
 
-Buatlah program untuk memeriksa apakah sebuah string merupakan palindrom atau bukan menggunakan **stack**.
+    Buatlah program untuk memeriksa apakah sebuah string merupakan palindrom atau bukan menggunakan **stack**.
 
-**Contoh Input**
+    **Contoh Input**
 
-```
-kasur_rusak
-```
+    ```
+    kasur_rusak
+    ```
 
-**Contoh Output**
+    **Contoh Output**
 
-```
-palindrom
-```
+    ```
+    palindrom
+    ```
 
-**Contoh Input**
+    **Contoh Input**
 
-```
-macbook pro
-```
+    ```
+    macbook pro
+    ```
 
-**Contoh Output**
+    **Contoh Output**
 
-```
-mahal, eh bukan palindrom deh
-```
+    ```
+    mahal, eh bukan palindrom deh
+    ```
 
-## Soal 2
+- ## Soal 2
 
-Sebuah klinik TC sedang melayani antrian pasien. Setiap pasien mempunyai id dan level urgensi masing-masing yang direpresentasikan oleh sebuah bilangan. Buatlah program untuk mensimulasikan antrian pada klinik tersebut.
+    Sebuah klinik TC sedang melayani antrian pasien. Setiap pasien mempunyai **id** dan **level urgensi** masing-masing yang direpresentasikan oleh sebuah bilangan. Buatlah program untuk mensimulasikan antrian pada klinik tersebut.
 
-### Input
+    ### Input
 
-Baris pertama adalah Q, banyaknya query. Setiap query dapat berupa:
-- `MASUK id x` - id adalah id dari orang dan x adalah tingkat urgensinya.
-- `LAYANI` - cetak id orang yang akan dilayani sekarang.
+    Baris pertama adalah Q, banyaknya query. Setiap query dapat berupa:
+    - `MASUK id x` - id adalah id dari orang dan x adalah tingkat urgensinya.
+    - `LAYANI` - cetak id orang yang akan dilayani sekarang.
 
-### Output
+    ### Output
 
-Untuk setiap query `LAYANI`, cetak id orang yang akan dilayani saat ini. Jika sudah tidak ada pasien yang antri, maka cetak "HORE".
+    Untuk setiap query `LAYANI`, cetak id orang yang akan dilayani saat ini. Jika sudah tidak ada pasien yang antri, maka cetak "HORE".
 
-### Contoh Input
+    ### Contoh Input
 
-```
-9
-MASUK 1 15
-MASUK 3 2
-MASUK 2 6
-MASUK 7 23
-LAYANI
-LAYANI
-MASUK 8 100
-LAYANI
-LAYANI
-```
+    ```
+    9
+    MASUK 1 15
+    MASUK 3 2
+    MASUK 2 6
+    MASUK 7 23
+    LAYANI
+    LAYANI
+    MASUK 8 100
+    LAYANI
+    LAYANI
+    ```
 
-### Contoh Output
+    ### Contoh Output
 
-```
-7
-1
-8
-2
-```
+    ```
+    7
+    1
+    8
+    2
+    ```
 
-## Soal 3
+- ## Soal 3
 
-Modifikasilah program stack, queue, deque dan priority queue pada github untuk menyimpan tipe string dengan maksimum karakter adalah 100 karakter.
+    Modifikasilah program stack, queue, deque dan priority queue pada github untuk menyimpan tipe string dengan maksimum karakter adalah 100 karakter.
 
