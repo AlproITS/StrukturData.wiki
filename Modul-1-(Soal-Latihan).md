@@ -49,7 +49,7 @@
     MASUK 1 15
     MASUK 3 2
     MASUK 2 6
-    MASUK 7 23
+    MASUK 7 15
     LAYANI
     LAYANI
     MASUK 8 100
@@ -60,8 +60,8 @@
     ### Contoh Output
 
     ```
-    7
     1
+    7
     8
     2
     ```
