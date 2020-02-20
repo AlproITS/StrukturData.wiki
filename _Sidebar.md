@@ -13,7 +13,7 @@
 - [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Queue))
 - [Deque](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Deque))
 - [Priority Queue (List Based)](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Priority-Queue))
-- Soal Latihan
+- [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Soal-Latihan))
 
 **Modul 2**
 
