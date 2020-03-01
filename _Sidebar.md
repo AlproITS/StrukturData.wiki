@@ -16,8 +16,10 @@
 - [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Soal-Latihan))
 
 **Modul 2**
-
-[BELUM TERSEDIA]
+- [Pengenalan Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Pengenalan-Tree))
+- [Binary Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Binary-Tree))
+- [Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Binary-Search-Tree))
+- [Traversal BST](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Traversal-BST))
 
 **Modul 3**
 
