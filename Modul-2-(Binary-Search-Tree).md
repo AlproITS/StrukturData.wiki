@@ -6,6 +6,10 @@
 - Subtree kanan sebuah node hanya berisi node dengan key **lebih besar** dari key node.
 - Subtree kiri dan kanan masing-masing juga harus berupa BST.
 
+![](img/bst-vs-not-bst.jpg)
+
+> Sumber Gambar: https://cdn.programiz.com/sites/tutorial2program/files/bst-vs-not-bst.jpg
+
 ## Implementasi Binary Search Tree
 
 [**Link Implementasi Lengkap `Binary Search Tree` dapat dilihat di sini**](https://github.com/AlproITS/StrukturData/)
@@ -67,6 +71,10 @@ typedef struct bst_t {
             return false;
     }
     ```
+    **Contoh**
+
+    ![](img/bst-search.jpg)
+    > Sumber Gambar: https://cdn.programiz.com/sites/tutorial2program/files/bst-search-downward-recursion-step.jpg
 
 - ### Insert
 
@@ -96,6 +104,10 @@ typedef struct bst_t {
         }
     }
     ```
+    **Contoh**
+
+    ![](img/bst-insert.jpg)
+    > Sumber Gambar: https://cdn.programiz.com/sites/tutorial2program/files/bst-downward-recursion-step.jpg
 
 - ### Remove
 
