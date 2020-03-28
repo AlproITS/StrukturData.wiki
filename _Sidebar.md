@@ -23,7 +23,8 @@
 
 **Modul 3**
 
-[BELUM TERSEDIA]
+- [Self-Balancing Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST))
+- [AVL Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(AVL-Tree))
 
 **Modul 4**
 

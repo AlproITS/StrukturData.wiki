@@ -30,7 +30,6 @@
 ### Modul 3: Self Balancing BST: AVL-Tree
 
 - Self-Balancing BST
-- Binary Tree Rotation
 - AVL Tree
 
 ### Modul 4: C++ Standard-Template Library dan Pengenalan Graf
