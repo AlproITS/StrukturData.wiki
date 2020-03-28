@@ -14,6 +14,8 @@ AVL memiliki terminology yang sama seperti pada modul sebelumnya, hanya terdapat
 
 ## Representasi Node
 
+[**Link Implementasi Lengkap `AVL Tree` dapat dilihat di sini >**](https://github.com/AlproITS/StrukturData/)
+
 Representasi node pada AVL Tree sama dengan BST hanya saja ada tambahan data berupa tinggi pada tiap nodenya.
 
 ```c
