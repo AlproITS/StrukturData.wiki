@@ -1,3 +1,5 @@
+<p><img src="https://img.shields.io/badge/Status-Under%20Review-red?style=for-the-badge"></p>
+
 # AVL Tree (*Adelson-Velsky and Landis Tree*)
 
 AVL tree merupakan sebuah self balanced BST dimana setiap nodenya mempertahankan perbedaan tinggi antara node kiri dan node kananya yang disebut balance factor. Nilai balance factor pada AVL tidak boleh melebihi 1. 
