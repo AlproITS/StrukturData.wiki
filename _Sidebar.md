@@ -28,8 +28,8 @@
 
 **Modul 4**
 
-[BELUM TERSEDIA]
+<p><img src="https://img.shields.io/badge/Status-Not%20Available-red"></p>
 
 **Modul 5**
 
-[BELUM TERSEDIA]
+<p><img src="https://img.shields.io/badge/Status-Not%20Available-red"></p>
