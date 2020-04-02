@@ -1,3 +1,5 @@
+<p><img src="https://img.shields.io/badge/Status-Under%20Review-red?style=for-the-badge"></p>
+
 ## Apa itu Self-Balancing BST?
 
 Self-Balancing BST merupakan sebuah binary tree yang dapat menyeimbangkan dirinya sendiri, dalam hal ini meminimalisir perbedaan tinggi (height) saat terjadi insertion atau deletion pada node-node pohon tersebut. Self-Balancing BST ini berguna untuk mempercepat pencarian dalam sebuah binary tree. Dengan menggunakan Self Balancing BST memungkinkan kita mendapatkan kompleksitas waktu O(log n).
