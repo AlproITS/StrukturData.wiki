@@ -1,4 +1,4 @@
-<p><img src="https://img.shields.io/badge/Status-Under%20Review-red?style=for-the-badge"></p>
+<p><img src="https://img.shields.io/badge/Status-Stable-green?style=for-the-badge"></p>
 
 ## Apa itu Self-Balancing BST?
 
