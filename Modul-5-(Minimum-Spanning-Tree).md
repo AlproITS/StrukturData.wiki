@@ -12,9 +12,9 @@ Misalkan terdapat sebuah graph G yang merupakan undirected weighted graph, maka 
 
 Terdapat 2 implementasi yang terkenal untuk mengimplementasikan Minimum Spanning Tree, yaitu *Kruskal’s Algorithm* dan *Prim’s Algorithm*. Namun yang akan kita bahas saat ini adalah *Kruskal’s Algorithm*.
 
-## *Kruskal's Algorithm*
+## Algoritma Kruskal
 
-Algoritma Kruskal menambahkan edge satu per satu sehingga menjadi Spanning Tree. Algoritma Kruskal merupakan pendekatan greedy di mana pada setiap iterasi mencari edge dengan weight terkecil untuk ditambahkan sehingga dapat membentuk Spanning Tree.
+**Algoritma Kruskal menambahkan edge satu per satu sehingga menjadi Spanning Tree.** Algoritma Kruskal merupakan pendekatan greedy di mana pada setiap iterasi mencari edge dengan weight terkecil untuk ditambahkan sehingga dapat membentuk Spanning Tree.
 
 Pada Algoritma Kruskal, untuk mendapatkan Minimum Spanning Tree, berikut merupakan 3 langkah yang dilakukan:
 1.  Sort secara non-descending (tidak menurun) semua edge berdasarkan weight-nya
@@ -22,6 +22,7 @@ Pada Algoritma Kruskal, untuk mendapatkan Minimum Spanning Tree, berikut merupak
 3.  Lakukan langkah ke-2 hingga terbentuk V – 1 edge pada Spanning Tree.
 
 **Contoh**:
+
 <img src="img/m5-19.png" width="350">
 MST = 0
 <img src="img/m5-20.png" width="350">
