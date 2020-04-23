@@ -1,4 +1,4 @@
-# Modul 4 (Traversal Graf)
+# Traversal Graf
 
 ## Depth First Search (DFS)
 

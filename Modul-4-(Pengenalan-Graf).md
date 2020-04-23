@@ -1,4 +1,4 @@
-# Modul 4 (Pengenalan Graf)
+# Pengenalan Graf
 
 Graf adalah sekumpulan _vertex/node_ yang dihubungkan oleh nol atau lebih _edge_.
 

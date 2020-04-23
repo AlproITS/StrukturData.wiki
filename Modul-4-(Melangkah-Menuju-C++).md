@@ -1,4 +1,4 @@
-# Modul 4 (Melangkah menuju C++)
+# Melangkah menuju C++
 
 Setelah satu tahun belajar C, sekarang kita akan mempelajari C++.
 

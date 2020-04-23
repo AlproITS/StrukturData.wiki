@@ -1,11 +1,11 @@
-# Modul 4 (C++ Standard Template Library Container)
+# C++ Standard Template Library Container
 
 **Container** adalah sebuah obyek yang digunakan untuk menyimpan sekumpulan obyek lain (disebut sebagai elemen pada container tersebut) dan mengatur ruang penyimpanannya.  
 Pada C++, **container** diimplementasikan sebagai **template class**, sehingga tersedia fungsi-fungsi untuk mengakses elemen-elemennya.  
 
 ## `std::array`
 
-### [Contoh implementasi lengkap `std::array`](STL/array.cpp)
+### [Contoh implementasi lengkap `std::array`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/array.cpp)
 
 Masih ingat [Array](https://github.com/AlproITS/DP_modul-2)?  
 `std::array` merupakan jenis struktur data yang menampung elemen secara sekuensial dengan ukuran (kapasitas) yang tetap (**fixed-size**).  
@@ -25,7 +25,7 @@ Operasi-operasi pada `std::array`:
 
 ## `std::vector`
 
-### [Contoh implementasi lengkap `std::vector`](STL/vector.cpp)
+### [Contoh implementasi lengkap `std::vector`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/vector.cpp)
 
 Masih ingat [Dynamic Array](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))?  
 `std::vector` merupakan jenis struktur data yang merepresentasikan array dengan kemampuan untuk berubah ukuran (kapasitas) secara dinamis sesuai dengan banyaknya data yang dimasukkan.  
@@ -54,7 +54,7 @@ Operasi-operasi pada `std::vector`:
 
 ## `std::list`
 
-### [Contoh implementasi lengkap `std::list`](STL/list.cpp)
+### [Contoh implementasi lengkap `std::list`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/list.cpp)
 
 Masih ingat [Linked List](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List))?  
 `std::list` merupakan jenis struktur data yang menampung elemen secara sekuensial dan mampu melakukan operasi `insert()` dan `erase()` secara **constant time**.  
@@ -87,7 +87,7 @@ Operasi-operasi pada `std::list`:
 
 ## `std::stack`
 
-### [Contoh implementasi lengkap `std::stack`](STL/stack.cpp)
+### [Contoh implementasi lengkap `std::stack`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/stack.cpp)
 
 Masih ingat [Stack](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Stack))?  
 `std::stack` merupakan jenis struktur data dinamis yang mengikuti prinsip Last In First Out (LIFO).  
@@ -102,7 +102,7 @@ Operasi-operasi pada `std::stack`:
 
 ## `std::queue`
 
-### [Contoh implementasi lengkap `std::queue`](STL/queue.cpp)
+### [Contoh implementasi lengkap `std::queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/queue.cpp)
 
 Masih ingat [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Queue))?  
 `std::queue` merupakan jenis struktur data dinamis yang mengikuti prinsip First In First Out (FIFO).  
@@ -118,7 +118,7 @@ Operasi-operasi pada `std::queue`:
 
 ## `std::deque`
 
-### [Contoh implementasi lengkap `std::deque`](STL/deque.cpp)
+### [Contoh implementasi lengkap `std::deque`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/deque.cpp)
 
 Masih ingat [Deque](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Deque))?  
 `std::deque` (**double-ended queue**) merupakan jenis struktur data dinamis yang dapat menambah data atau mengurangi data baik di posisi awal maupun posisi akhir.
@@ -146,7 +146,7 @@ Operasi-operasi pada `std::deque`:
 
 ## `std::priority_queue`
 
-### [Contoh implementasi lengkap `std::priority_queue`](STL/priority_queue.pp)
+### [Contoh implementasi lengkap `std::priority_queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/priority_queue.pp)
 
 Masih ingat [Priority Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Priority-Queue))?  
 `std::priority_queue` merupakan jenis struktur data dinamis yang dapat otomatis menampung elemen dengan susunan terurut secara **descending** (**default**, dapat diubah).  
@@ -161,7 +161,7 @@ Operasi-operasi pada `std::priority_queue`:
 
 ## `std::map`
 
-### [Contoh implementasi lengkap `std::map`](STL/map.cpp)
+### [Contoh implementasi lengkap `std::map`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/map.cpp)
 
 `std::map` merupakan **associative container** yang menampung elemen dengan dalam bentuk **key**-**value**.  
 Operasi-operasi pada `std::map`:  
@@ -181,7 +181,7 @@ Operasi-operasi pada `std::map`:
 
 ## `std::set`
 
-### [Contoh implementasi lengkap `std::set`](STL/set.cpp)
+### [Contoh implementasi lengkap `std::set`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/set.cpp)
 
 `std::set` merupakan **associative container** yang menampung elemen dalam bentuk **key**-**value**, dimana **value**-nya merupakan **key**-nya, sehingga setiap elemen merupakan elemen yang unik.  
 Operasi-operasi pada `std::set`:  
@@ -203,7 +203,7 @@ Operasi-operasi pada `std::set`:
 
 ## Policy-Based Data Structure (PBDS)
 
-### [Contoh implementasi lengkap PBDS](STL/PBDS.cpp)
+### [Contoh implementasi lengkap PBDS](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/PBDS.cpp)
 
 Kurang lebih, struktur data ini berfungsi sama seperti `std::set` tetapi, memiliki tambahan fungsi lain yaitu :
 
