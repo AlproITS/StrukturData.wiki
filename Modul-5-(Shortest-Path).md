@@ -8,7 +8,7 @@
 
 Algoritma Dijkstra sendiri mempunyai banyak variasi, tapi yang paling umum adalah untuk mencari shortest path dari source vertex ke semua vertex lainnya.
 
-**Langkah-langkah**:
+- ### Langkah-langkah:
 1.  Set semua jarak vertex dengan infinity (dapat digantikan dengan nilai yang sangat besar atau nilai yang tidak akan terpakai) kecuali jarak dari source yang akan di-set 0.
 2.  Push vertex source ke min-priority queue (priority queue dengan pengurutan dari kecil ke besar) dengan format (distance, vertex), untuk pembanding dari min-priority queue akan menggunakan distance dari vertex.
 3.  Pop vertex dengan distance yang paling minimum dari priority queue
@@ -16,7 +16,7 @@ Algoritma Dijkstra sendiri mempunyai banyak variasi, tapi yang paling umum adala
 5.  Apabila hasil dari pop vertex tersebut telah di visit sebelumnya, maka lakukan continue.
 6.  Lakukan langkah ke-3 sampai ke-5 hingga priority queue kosong.
 
-**Contoh**:
+- ### Contoh:
 Cari shortest path dari vertex A ke semua vertex lainnya.
 
 <img src="img/m5-28.png" width="350">
@@ -41,7 +41,7 @@ Step 4:\
 Step 5:\
 <img src="img/m5-34.png" width="550">
 
-**Implementasi Djikstra**:
+- ## Implementasi Djikstra:
 
     ```C
     // pii pair of integer, integer

@@ -21,7 +21,7 @@ Pada Algoritma Kruskal, untuk mendapatkan Minimum Spanning Tree, berikut merupak
 2.  Tambahkan edge dengan weight terkecil. Apabila terjadi cycle pada Spanning Tree, maka hapus edge tersebut. Apabila tidak, tambahkan edge tersebut pada Spanning Tree.
 3.  Lakukan langkah ke-2 hingga terbentuk V – 1 edge pada Spanning Tree.
 
-**Contoh**:
+- ## Contoh:
 
 <img src="img/m5-19.png" width="350">
 MST = 0
