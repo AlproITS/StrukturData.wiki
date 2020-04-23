@@ -77,17 +77,15 @@ Algoritma DFS adalah algoritma rekursif yang menggunakan gagasan backtracking. D
 
 - ## Ilustrasi
 
-<img src="img/m5-9.png" width="100">
-![](img/m5-9.png)
-![](img/m5-10.png)
-![](img/m5-11.png)
-![](img/m5-12.png)
-![](img/m5-13.png)
-![](img/m5-14.png)
-![](img/m5-15.png)
-![](img/m5-16.png)
-![](img/m5-17.png)
-
+<img src="img/m5-9.png" width="250">
+<img src="img/m5-10.png" width="250">
+<img src="img/m5-11.png" width="250">
+<img src="img/m5-12.png" width="250">
+<img src="img/m5-13.png" width="250">
+<img src="img/m5-14.png" width="250">
+<img src="img/m5-15.png" width="250">
+<img src="img/m5-16.png" width="250">
+<img src="img/m5-17.png" width="250">
 
 - ## Implementasi BFS
 
