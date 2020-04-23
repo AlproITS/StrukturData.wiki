@@ -22,16 +22,16 @@
 - [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Soal-Latihan))
 
 **Modul 3**
-
 - [Self-Balancing Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST))
 - [AVL Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(AVL-Tree))
 
 **Modul 4**
-
-<p><img src="https://img.shields.io/badge/Status-Not%20Available-red"></p>
+- [Melangkah Menuju C++](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Melangkah-Menuju-C++))
+- [Standard Template Library Container](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(STL-Container))
+- [Pengenalan Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf))
+- [Traversal Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Graph-Traversal))
 
 **Modul 5**
-
 - [Aplikasi BFS dan DFS](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS))
 - [Minimum Spanning Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
 - [Shortest Path](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Shortest-Path))
