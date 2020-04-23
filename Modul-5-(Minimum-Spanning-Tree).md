@@ -29,6 +29,19 @@ MST = 0
 MST = 1
 <img src="img/m5-21.png" width="350">
 MST = 3
+<img src="img/m5-22.png" width="350">
+MST = 5
+<img src="img/m5-23.png" width="350">
+MST = 9
+<img src="img/m5-24.png" width="350">
+MST = 13
+<img src="img/m5-25.png" width="350">
+MST = 20
+<img src="img/m5-26.png" width="350">
+MST = 28
+<img src="img/m5-27.png" width="350">
+MST = 37
+
 
 **Untuk menentukan apakah penambahan suatu edge dapat menyebabkan cycle, dapat dilakukan disjoint set union (DSU).** DSU akan memiliki operasi untuk menggabungkan dua set, dan itu akan dapat menentukan set elemen tertentu. Dengan cara mencari parent dari 2 set yang akan dilakukan pengecekan. Apabila 2 set tersebut memiliki parent yang sama, maka jika dilakukan penambahan edge akan terjadi cycle. Karena itu, edge tidak ditambahkan pada Spanning Tree.
 
