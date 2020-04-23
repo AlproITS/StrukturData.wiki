@@ -42,7 +42,7 @@ Step 5:\
 <img src="img/m5-34.png" width="500">
 
 
-- ## Djikstra
+**Implementasi Djikstra**:
 
     ```C
     // pii pair of integer, integer
