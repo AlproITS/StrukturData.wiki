@@ -2,7 +2,7 @@
 
 ## Shortest Path Problem
 
-**Pada permasalahan graph**, Shortest Path Problem merupakan pencarian path dari 2 vertex pada suatu graph yang mempunyai penjumlahan weight yang paling minimum. Permasalahan ini dapat diselesaikan dengan mudah menggunakan BFS apabila semua edge mempunyai weight 1. Namun, pada permasalahan kali ini, weight dapat bernilai berapapun. Terdapat banyak sekali implementasi untuk penyelesaian Shortest Path Problem, tapi yang akan kita bahas saat ini adalah *Dijkstra’s Algorithm*.
+**Pada permasalahan graph, Shortest Path Problem merupakan pencarian path dari 2 vertex pada suatu graph yang mempunyai penjumlahan weight yang paling minimum.** Permasalahan ini dapat diselesaikan dengan mudah menggunakan BFS apabila semua edge mempunyai weight 1. Namun, pada permasalahan kali ini, weight dapat bernilai berapapun. Terdapat banyak sekali implementasi untuk penyelesaian Shortest Path Problem, tapi yang akan kita bahas saat ini adalah *Dijkstra’s Algorithm*.
 
 ## Algoritma Djikstra
 
@@ -21,33 +21,35 @@ Cari shortest path dari vertex A ke semua vertex lainnya.
 
 <img src="img/m5-28.png" width="350">
 
-Inisial:
-<img src="img/m5-29.png" width="500">
+***
 
-Step 1:
-<img src="img/m5-30.png" width="500">
+Inisial:\
+<img src="img/m5-29.png" width="550">
 
-Step 2:
-<img src="img/m5-31.png" width="500">
+Step 1:\
+<img src="img/m5-30.png" width="550">
 
-Step 3:
-<img src="img/m5-32.png" width="500">
+Step 2:\
+<img src="img/m5-31.png" width="550">
 
-Step 4:
-<img src="img/m5-33.png" width="500">
+Step 3:\
+<img src="img/m5-32.png" width="550">
 
-Step 5:
-<img src="img/m5-34.png" width="500">
+Step 4:\
+<img src="img/m5-33.png" width="550">
+
+Step 5:\
+<img src="img/m5-34.png" width="550">
 
 
-- ## Djikstra
+**Implementasi Djikstra**:
 
     ```C
     // pii pair of integer, integer
     typedef pair <int, int> pii;
     int dist[10];
     vector <pii> v[10];
-
+    
     void dijkstra(int s, int n) {
         priority_queue <pii, vector <pii>, greater <pii> > pq;
         set <int> seen;
