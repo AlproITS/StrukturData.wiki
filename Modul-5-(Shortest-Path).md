@@ -41,7 +41,6 @@ Step 4:\
 Step 5:\
 <img src="img/m5-34.png" width="550">
 
-
 **Implementasi Djikstra**:
 
     ```C
@@ -49,7 +48,7 @@ Step 5:\
     typedef pair <int, int> pii;
     int dist[10];
     vector <pii> v[10];
-    
+
     void dijkstra(int s, int n) {
         priority_queue <pii, vector <pii>, greater <pii> > pq;
         set <int> seen;
