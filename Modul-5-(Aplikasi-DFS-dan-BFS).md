@@ -77,6 +77,7 @@ Algoritma DFS adalah algoritma rekursif yang menggunakan gagasan backtracking. D
 
 - ## Ilustrasi
 
+<img src="img/m5-9.png" width="100">
 ![](img/m5-9.png)
 ![](img/m5-10.png)
 ![](img/m5-11.png)
