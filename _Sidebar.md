@@ -32,4 +32,6 @@
 
 **Modul 5**
 
-<p><img src="https://img.shields.io/badge/Status-Not%20Available-red"></p>
+- [Aplikasi BFS dan DFS](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS))
+- [Minimum Spanning Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
+- [Shortest Path](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Shortest-Path))
