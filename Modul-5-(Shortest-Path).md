@@ -21,22 +21,24 @@ Cari shortest path dari vertex A ke semua vertex lainnya.
 
 <img src="img/m5-28.png" width="350">
 
-Inisial:
+***
+
+Inisial:\
 <img src="img/m5-29.png" width="500">
 
-Step 1:
+Step 1:\
 <img src="img/m5-30.png" width="500">
 
-Step 2:
+Step 2:\
 <img src="img/m5-31.png" width="500">
 
-Step 3:
+Step 3:\
 <img src="img/m5-32.png" width="500">
 
-Step 4:
+Step 4:\
 <img src="img/m5-33.png" width="500">
 
-Step 5:
+Step 5:\
 <img src="img/m5-34.png" width="500">
 
 
