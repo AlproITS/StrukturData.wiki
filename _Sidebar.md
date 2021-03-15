@@ -5,8 +5,8 @@
 **Modul 0**
 - [Pengenalan Struktur Data](https://github.com/AlproITS/StrukturData/wiki/Modul-0)
 - [Dynamic Array](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))
-- [Linked List](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List))
-- [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Soal-Latihan))
+- Linked List [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0-(Linked-List))
+- Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0-(Practice))
 
 **Modul 1**
 - Stack [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Stack)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Stack))
