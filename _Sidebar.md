@@ -9,11 +9,11 @@
 - [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Soal-Latihan))
 
 **Modul 1**
-- [Stack](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Stack))
-- [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Queue))
-- [Deque](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Deque))
-- [Priority Queue (List Based)](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Priority-Queue))
-- [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Soal-Latihan))
+- Stack [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Stack)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Stack))
+- Queue [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Queue)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Queue))
+- Deque [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Deque)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Deque))
+- Priority Queue (List Based) [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Priority-Queue)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Priority-Queue))
+- Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Practice))
 
 **Modul 2**
 - [Pengenalan Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Pengenalan-Tree))
