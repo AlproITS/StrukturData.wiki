@@ -3,8 +3,8 @@
 **[Home](https://github.com/AlproITS/StrukturData/wiki)**
 
 **Modul 0**
-- [Pengenalan Struktur Data](https://github.com/AlproITS/StrukturData/wiki/Modul-0)
-- [Dynamic Array](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))
+- Pengenalan Struktur Data [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0)
+- Dynamic Array [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0-(Dynamic-Array))
 - Linked List [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0-(Linked-List))
 - Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-0-(Practice))
 
