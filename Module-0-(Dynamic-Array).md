@@ -1,6 +1,6 @@
 # Dynamic Array
 
-Array is a fundamental data structure that is often used for storing data. It is static, which means its size is constant and cannot grow or shrink. It is possible to access an array element in a constant time as well (notated O(1)).
+Array is a fundamental data structure that is often used for storing data. It is static, which means its size is constant and cannot grow or shrink. It is possible to access an array element in a constant time as well (notated as # O(1)).
 
 > We're going to use the term **“Static Array”** to address fixed-size arrays
 
@@ -16,7 +16,7 @@ Suppose an integer array with an initial capacity of 2. When the array is alread
 
 ![](img/m0-1.png)
 
-When a dynamic array is full, the program automatically allocates space for a new array usually double the initial size. It then copies the elements from the original array to the new resized one. Here, we can see two areas of the new array:
+When a dynamic array is full, the program automatically allocates space for a new array usually double the initial size (growth factor = 2). It then copies the elements from the original array to the new resized one. Here, we can see two areas of the new array:
 
 - **_Logical Size_** is the accessible area (accessible through indexing).
 - **_Capacity_** is the actual array size, with area outside the logical size being inaccessible.
@@ -49,11 +49,11 @@ In general, a dynamic array supports basic operations such as:
 
 ## ADT Implementation: **`DynamicArray`**
 
-[**The full implementation for `Dynamic Array` can be found here**](https://github.com/AlproITS/StrukturData/)
+[**The full implementation of `Dynamic Array` in C and C++ can be found here**](https://github.com/AlproITS/StrukturData/)
 
-The implementation of a dynamic array in this module will be represented as a dynamic array of integer. The initial capacity is 2 with growth factor being 2 as well.
+The implementation of a dynamic array in this module will be represented as an array of integers. The initial capacity is 2 with growth factor being 2 as well.
 
-Below is the time complexity of the implementation.
+Below is the time complexity of the Dynamic Array implementation in this module.
 
 **Operation**|**Time Complexity**
 -----|-----
@@ -67,7 +67,7 @@ getAt|O(1)
 
 - ### Dynamic Array Structure
 
-The structure of a dynamic array as an ADT can be defined as below: having an array (`_arr`), information on size (`_size`) and capacity (`_capacity`).
+    The structure of a dynamic array as an ADT can be defined as below: with array as `_arr`, size as `_size` and capacity as `_capacity`.
 
     ```c
     typedef struct dynamicarr_t {
@@ -92,7 +92,7 @@ The structure of a dynamic array as an ADT can be defined as below: having an ar
 
     **Use Case 1: when array capacity is still sufficient**
 
-    + pushBack inserts data at the end, after the latest inserted element.
+    + `pushBack` inserts data at the end, after the latest inserted element.
 
     **Use Case 2: when array is at maximum capacity**
 
@@ -123,7 +123,7 @@ The structure of a dynamic array as an ADT can be defined as below: having an ar
 
 - ### popBack
 
-Removing the last element by using **popBack** can be done by decreasing the size of the array, so that accessible indexes do not exceed the size's value. Make sure array is not empty before executing **popBack**.
+    Removing the last element by using **popBack** can be done by decreasing the size of the array, so that accessible indexes do not exceed the size's value. Make sure the array is not empty before executing **popBack**.
 
     ```c
     void dArray_popBack(DynamicArray *darray) {
@@ -134,8 +134,9 @@ Removing the last element by using **popBack** can be done by decreasing the siz
 
 - ### back
 
-To access the last element of an array, we can use the value of **size-1** as the index
-```c
+    To access the last element of an array, we can acces the element with index of **size-1**.
+
+    ```c
     int dArray_back(DynamicArray *darray) {
         if (!dArray_isEmpty(darray))
             return darray->_arr[darray->_size-1];
@@ -145,7 +146,7 @@ To access the last element of an array, we can use the value of **size-1** as th
 
 - ### front
 
-To access the front element, we can use the value of 0.
+    To access the front element, we can use the value of 0.
 
     ```c
     int dArray_front(DynamicArray *darray) {
@@ -157,11 +158,10 @@ To access the front element, we can use the value of 0.
 
 - ### setAt
 
-**setAt** operation can be done by changing the value of the index/position wanted. Don't forget to perform validation of whether the index inputted is valid and that the array is not empty.
+    **setAt** operation can be done by changing the value of the index/position wanted. Don't forget to perform validation of whether the index passed is valid and whether the array is empty.
 
     ```c
-    void dArray_setAt(
-        DynamicArray *darray, unsigned index, int value)
+    void dArray_setAt(DynamicArray *darray, unsigned index, int value)
     {
         if (!dArray_isEmpty(darray)) {
             if (index >= darray->_size)
@@ -174,7 +174,7 @@ To access the front element, we can use the value of 0.
 
 - ### getAt
 
-**getAt** operation can be done by using the wanted value as the index/position wanted. Don't forget to perform validation of whether the index inputted is valid and that the array is not empty.
+    The **getAt** operation can be done by using the wanted value as the index/position wanted. Don't forget to perform validation of whether the index passed is valid and whether array is empty.
 
     ```c
     int dArray_getAt(DynamicArray *darray, unsigned index)
