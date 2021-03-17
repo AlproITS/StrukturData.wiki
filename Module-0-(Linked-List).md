@@ -91,16 +91,16 @@ Here is the list of time complexity in this implementation:
 
 **Operation**|**Function**|**Time complexity**
 -----|-----|-----
-pushBack|Memasukkan data baru dari belakang.|O(N)
-pushFront|Memasukkan data baru dari depan.|O(1)
-insertAt|Memasukkan data baru pada posisi tertentu.|O(N) (Worst-case)
-popBack|Menghapus node paling belakang.|O(N)
-popFront|Menghapus node paling depan.|O(1)
-remove(x)|Menghapus node pertama dengan data x.|O(N) (Worst-case)
-front|Mendapatkan nilai node terdepan.|O(1)
-back|Mendapatkan nilai node paling belakang.|O(N)
-getAt|Mendapatkan nilai node pada posisi tertentu.|O(N) (Worst-case)
-isEmpty|Memeriksa apakah list kosong.|O(1)
+pushBack|Inserting new data from the back.|O(N)
+pushFront|Inserting new data from the front.|O(1)
+insertAt|Inserting new data at a certain position.|O(N) (Worst-case)
+popBack|Erasing node from the back.|O(N)
+popFront|Erasing node from the front.|O(1)
+remove(x)|Erasing first data with the value x.|O(N) (Worst-case)
+front|Retrieving value of the first node.|O(1)
+back|Retrieving value of the last node.|O(N)
+getAt|Retrieving value of a node at a certain position|O(N) (Worst-case)
+isEmpty|Checking whether the list is empty or not.|O(1)
 
 - ### Node Representation
 
