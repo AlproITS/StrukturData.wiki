@@ -169,7 +169,7 @@ isEmpty|Checking whether the list is empty or not.|O(1)
 
     + Create a new node.
     + If the list is empty, make the new node as **`head`**. 
-    + If the list is not empty, then it's clear that **`next``** from the new node is **`head`**. 
+    + If the list is not empty, then it's clear that **`next`** from the new node is **`head`**. 
 
     ```c
     void slist_pushFront(SinglyList *list, int value) 
