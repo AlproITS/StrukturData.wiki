@@ -16,10 +16,10 @@
 - Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-1-(Practice))
 
 **Modul 2**
-- [Pengenalan Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Pengenalan-Tree))
-- [Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Binary-Search-Tree))
-- [Traversal BST](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Traversal-BST))
-- [Soal Latihan](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Soal-Latihan))
+- Pengenalan Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Pengenalan-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-2-(Tree-Introduction))
+- Binary Search Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Binary-Search-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-2-(Binary-Search-Tree))
+- Traversal BST [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Traversal-BST)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-2-(BST-Traversal))
+- Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-2-(Practice))
 
 **Modul 3**
 - [Self-Balancing Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST))
