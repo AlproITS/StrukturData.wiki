@@ -22,8 +22,8 @@
 - Soal Latihan [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-2-(Soal-Latihan)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-2-(Practice))
 
 **Modul 3**
-- [Self-Balancing Binary Search Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST))
-- [AVL Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(AVL-Tree))
+- Self-Balancing Binary Search Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(Self-Balancing-BST)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-3:-Self-Balancing-BST)
+- AVL Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(AVL-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-3:-AVL-Tree)
 
 **Modul 4**
 - [Melangkah Menuju C++](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Melangkah-Menuju-C++))
