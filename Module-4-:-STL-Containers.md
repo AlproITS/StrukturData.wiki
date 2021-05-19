@@ -27,7 +27,7 @@ Operations on `std::array`:
 
 ### [Example of complete implementation of `std::vector`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/vector.cpp)
 
-Do you still remember [Dynamic Array] (https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))?
+Do you still remember [Dynamic Array](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Dynamic-Array))?
 `std::vector` is a type of data structure that represents an array with the ability to change size (capacity) dynamically according to the amount of data entered.
 Operations on `std::vector`:
 
