@@ -161,7 +161,7 @@ Operations on `std::priority_queue`:
 
 ## `std::map`
 
-### [Example of complete implementation of `std::map`] (https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/map.cpp)
+### [Example of complete implementation of `std::map`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/map.cpp)
 
 `std::map` is an **associative container** that holds elements in the form **key** - **value**.
 Operations on `std::map`:
@@ -178,3 +178,39 @@ Operations on `std::map`:
 - `swap ()` - Swap all elements on a map with all elements in another map that have the same data type (size can be different).
 - `find ()` - Finds elements by ** key **.
 - `count ()` - Finds the number of elements with the same value. 
+
+## `std::set`
+
+### [Example of complete implementation of `std:: set`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/set.cpp)
+
+`std::set` is an **associative container** that holds elements in the form **key** - **value**, where the **value** is the **key**, so that each element is a unique element.
+Operations on `std::set`:
+
+- `begin ()` - An iterator for the start of the sequence.
+- `end ()` - An iterator for the element after the end of the sequence.
+- `size ()` - Get the number of elements.
+- `max_size ()` - Get the maximum number of elements the set can hold.
+- `empty ()` - Checks whether the set is empty or not. If set size is 0, returns true. Otherwise, returns the value `false`.
+- `insert ()` - Inserts a value at a specific position (or **range**).
+- `erase ()` - Deletes the value at a specific position (or **range**).
+- `clear ()` - Deletes all elements, so the size is set to 0.
+- `swap ()` - Swaps all elements in a set with all elements in another set that have the same data type (size can be different).
+- `find ()` - Finds elements by **key**.
+- `count ()` - Finds the number of elements with the same value. Since each element in the set is a unique element, if the element is found it will return the value `1`, while if not found it will return the value `0`.
+- `lower_bound (val)` - returns an iterator pointing to the smallest value key not less than $val$. If it doesn't exist, it returns the `end ()` iterator.
+- `upper_bound (val)` - returns an iterator pointing to the smallest value greater than $val$. If it doesn't exist, it returns the `end ()` iterator.
+
+## Policy-Based Data Structure (PBDS)
+
+### [Example of full PBDS implementation] (https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/PBDS.cpp)
+
+More or less, this data structure functions the same as `std::set` but has additional functions, namely:
+
+- `find_by_order (k)` - Returns a number in the order K if ordered in _ascending_.
+- `order_of_key (val)` - Returns the number of numbers that have a value less than $val$.
+
+The implementation of `map`,` set`, `priority_queue`, and` PBDS` uses the _balanced binary search tree_ or _heap_ data structure which causes accessing the elements in the STL to take logarithmic time to the number of elements $ O(lg N)$.
+Whereas other STLs described in this module take constant time to access their elements $O (1)$.
+
+For more detailed information about STL, please read: cplusplus.com
+Especially for PBDS can be seen at: https://codeforces.com/blog/entry/11080 
