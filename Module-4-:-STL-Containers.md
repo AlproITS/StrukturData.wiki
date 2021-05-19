@@ -51,3 +51,67 @@ Operations on `std::vector`:
 - `sort(first, last)` - Sorts the elements in the array by _descending_ in the range (first, last).
 - `lower_bound(first, last, val)` - Returns an iterator that points to the smallest element not less than $ val $ in the range (first, last). If it doesn't exist, it returns the last iterator.
 - `upper_bound(first, last, val)` - Returns an iterator that points to the smallest element that is more than $ val $ in the range (first, last). If it doesn't exist, it returns the last iterator. 
+
+## `std::list`
+
+### [Example of complete implementation of `std::list`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/list.cpp)
+
+Do you still remember [Linked List](https://github.com/AlproITS/StrukturData/wiki/Modul-0-(Linked-List))?
+`std::list` is a type of data structure that holds elements sequentially and is capable of performing `insert ()`and `erase ()`operations **constant time**.
+Operations on `std::list`:
+
+- `front ()` - Accesses the first position element.
+- `back ()` - Accesses the element in the last position.
+- `begin ()` - An iterator for the start of the sequence.
+- `end ()` - An iterator for the element after the end of the sequence.
+- `size ()` - Get the number of elements.
+- `max_size ()` - Get the maximum number of elements the list can hold.
+- `resize ()` - Resizes the list to a specified number of elements. `resize ()` can also be accompanied by specifying a specific value, but it will not change an element that has a previous value (as opposed to `assign ()`).
+- `empty ()` - Checks whether the list is empty or not. If list size is 0, returns true. Otherwise, returns the value `false`.
+- `assign ()` - Set the size of the list to be the number of certain elements with a certain value on all elements.
+- `push_front ()` - Adds the element in the first position.
+- `pop_front ()` - Removes the element in the first position.
+- `push_back ()` - Adds the element at the last position.
+- `pop_back ()` - Removes the element in the last position.
+- `insert ()` - Inserts a value at a specific position (or **range**).
+- `erase ()` - Deletes the value at a specific position (or **range**).
+- `clear ()` - Deletes all elements, bringing the list size to 0.
+- `swap ()` - Swaps all elements in a list with all elements in another list that have the same data type (size can be different).
+- `reverse ()` - Reverses the order in which the elements are positioned.
+- `sort ()` - Sorts all elements in ** ascending ** (** default **, can be changed).
+- `merge ()` - Moves all elements in a list to another list, provided that both lists are ordered, so that all elements in the destination list are ordered.
+- `splice ()` - Move all elements or certain elements at a specific position in that list or another list.
+- `unique ()` - Removes duplicate elements from a list, leaving a list of unique elements.
+- `remove ()` - Removes an element with a specified value. Unlike `erase ()` which removes based on the position of the element, `remove ()` removes the element based on its value.
+- `remove_if ()` - Removes elements with a specific value that meet certain conditions.
+
+## `std::stack`
+
+### [Example of complete implementation of `std::stack`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/stack.cpp)
+
+Do you still remember [Stack](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Stack))?
+`std::stack` is a type of dynamic data structure that follows the principle of Last In First Out (LIFO).
+Operations on `std::stack`:
+
+- `top ()` - Accesses the first position element.
+- `size ()` - Get the number of elements.
+- `empty ()` - Checks whether the stack is empty or not. If the stack size is 0, returns true. Otherwise, returns the value `false`.
+- `push ()` - Adds the element in the first position.
+- `pop ()` - Removes the element in the first position.
+- `swap ()` - Swaps all elements on a stack with all elements on another stack that have the same data type (size can be different).
+
+## `std::queue`
+
+### [Example of complete implementation of `std :: queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/queue.cpp)
+
+Do you still remember [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1- (Queue))?
+`std: queue` is a type of dynamic data structure that follows the First In First Out (FIFO) principle.
+Operations on `std::queue`:
+
+- `front ()` - Accesses the first position element.
+- `back ()` - Accesses the element in the last position.
+- `size ()` - Get the number of elements.
+- `empty ()` - Checks whether the queue is empty or not. If queue size is 0, returns true. Otherwise, returns the value `false`.
+- `push ()` - Adds the element in the first position.
+- `pop ()` - Removes the element in the last position.
+- `swap ()` - Swaps all elements in a queue with all elements in another queue that have the same data type (size can be different).
