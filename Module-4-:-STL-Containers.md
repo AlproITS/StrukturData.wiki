@@ -102,10 +102,10 @@ Operations on `std::stack`:
 
 ## `std::queue`
 
-### [Example of complete implementation of `std :: queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/queue.cpp)
+### [Example of complete implementation of `std::queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/queue.cpp)
 
-Do you still remember [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1- (Queue))?
-`std: queue` is a type of dynamic data structure that follows the First In First Out (FIFO) principle.
+Do you still remember [Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Queue))?
+`std::queue` is a type of dynamic data structure that follows the First In First Out (FIFO) principle.
 Operations on `std::queue`:
 
 - `front ()` - Accesses the first position element.
