@@ -20,11 +20,11 @@ A graph is a set of vertices connected by zero or more edge.
 
 ## How to represent a graph
 
-There are 3 ways that are often used to represent a graph, namely
+There are 3 ways that are often used to represent a graph, namely  
 
-1. Adjacency Matrix
+1. Adjacency Matrix  
 We can represent a graph using a 2-dimensional array `Adjmat [V][V]` where AdjMat [i][j] is 1 if there is a _edge_ connecting _vertex_ i and _vertex_ j and 0 if it doesn't exist. The value of AdjMat[i][j] can also be _weight_ from a _edge_ to _weighted_ graph.
-For example, the adjacency matrix for the graph in the example is as follows:
+For example, the adjacency matrix for the graph in the example is as follows:  
 
 ```txt
 0 1 0 0 1 0
@@ -35,9 +35,9 @@ For example, the adjacency matrix for the graph in the example is as follows:
 0 0 0 1 0 0
 ```
 
-2. Adjacency List
-The main problem with using an adjacency matrix is ​​that it consumes as much as $V^2$ of memory for a graph with as many vertices as $V$ so it is not possible for a large graph.
-The solution to this problem is to use the _Adjacency List_. The idea of ​​representing using the _Adjacency List_ is to simply keep a list of other vertices that have an edge connected to a vertex. The implementation can be done using a vector like the following:
+2. Adjacency List  
+The main problem with using an adjacency matrix is ​​that it consumes as much as $V^2$ of memory for a graph with as many vertices as $V$ so it is not possible for a large graph.  
+The solution to this problem is to use the _Adjacency List_. The idea of ​​representing using the _Adjacency List_ is to simply keep a list of other vertices that have an edge connected to a vertex. The implementation can be done using a vector like the following:  
 
 ```cpp
 vector<int>adjList [V];
@@ -47,7 +47,7 @@ adjList[b].push_back(a);
 ```
 
 for _weighted_ graph we can use `pair <int,int>` as content of _Adjacency List_ to store adjacent _vertex_ and their weight.
-Here's an implementation for a _weighted_ graph:
+Here's an implementation for a _weighted_ graph:  
 
 ```cpp
 vector <pair <int,int>>adjList[V];
@@ -56,24 +56,22 @@ adjList[a].push_back (make_pair(b,c));
 adjList[b].push_back (make_pair(a,c));
 ```
 
-The use of this method in representing graphs is highly recommended because it is very efficient in memory usage and the time complexity of traversing.
+The use of this method in representing graphs is highly recommended because it is very efficient in memory usage and the time complexity of traversing.  
 
-3. Edge List
-The idea of ​​representing a graph using this method is to save all the existing lists in a graph. Storage can be done in a static or dynamic array such as `vector`
-The implementation can use a struct containing the vertex at the end of the edge and its weight. Another alternative if lazy creates a struct is to use a `pair <pair <int,int>,int>` to store the required information.
-Examples of implementation are as follows:
+3. Edge List  
+The idea of ​​representing a graph using this method is to save all the existing lists in a graph. Storage can be done in a static or dynamic array such as `vector`  
+The implementation can use a struct containing the vertex at the end of the edge and its weight. Another alternative if lazy creates a struct is to use a `pair <pair <int,int>,int>` to store the required information.  
+Examples of implementation are as follows:  
 
 ```cpp
 vector <pair<pair<int,int>,int>> edgeList;
-
 // inserts edge a-b with weight c
 edgeList.push_back(make_pair(make_pair(a, b),c));
 ```
 
-For _unweighted_ graph we can change the contents of the vector to `pair<int,int>`.
-This method is very useful in the Kruskal algorithm to find the Minimum Spanning Tree of a graph
-Note: even though it looks a little more complicated, I prefer the option of using pairs because actually using structs is more lazy. ehe.
-
+For _unweighted_ graph we can change the contents of the vector to `pair<int,int>`.  
+This method is very useful in the Kruskal algorithm to find the Minimum Spanning Tree of a graph  
+Note: even though it looks a little more complicated, I prefer the option of using pairs because actually using structs is hard.  
 ## Implicit Graph
 
 In some cases, we don't need a special data structure to store a graph so that it can be traced or operated. These cases occur if the graph is implicit graph. 
