@@ -26,7 +26,7 @@
 - AVL Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-3-(AVL-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-3:-AVL-Tree)
 
 **Modul 4**
-- [Melangkah Menuju C++](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Melangkah-Menuju-C++))
+- [Melangkah Menuju C++](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Melangkah-Menuju-C++)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-Heading-Towards-C--)
 - [Standard Template Library Container](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(STL-Container))
 - [Pengenalan Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf))
 - [Traversal Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Graph-Traversal))
