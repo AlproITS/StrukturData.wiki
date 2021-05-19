@@ -82,13 +82,13 @@ In some cases, we don't need a special data structure to store a graph so that i
 
 ![Implcit Graph](img/ImplicitGraph.PNG)
 
-1. A graph with implicit edges
-Example 1:
-As you often encounter in recursion modules at the basics of programming, a grid that contains the character '.' or '#' where we cannot visit grids containing '#'. (Figure A)
-Unconsciously, this is a graph where the vertex is the position containing '.' with an edge connects the two '.' touching each other. (Figure B)
-It can be seen that we don't need any of the 3 techniques to represent graphs as previously described.
-Example 2:
-A graph that is formed based on the movement of the horse pawns in a chess game. We can think of the tiles on chess as vertices of the graph, as well as an edge connecting 2 tiles if the tile can be visited by performing the pawn move. (Figure C)
-1. A graph with an edge that follows a rule
-Example:
-A graph with N vertices ([1..N]) where there is an edge connecting $i$ and $j$ if $(i+j)$ is prime. (Figure D) 
+1. A graph with implicit edges  
+Example 1:  
+As you often encounter in recursion modules at the basics of programming, a grid that contains the character '.' or '#' where we cannot visit grids containing '#'. (Figure A)  
+Unconsciously, this is a graph where the vertex is the position containing '.' with an edge connects the two '.' touching each other. (Figure B)  
+It can be seen that we don't need any of the 3 techniques to represent graphs as previously described.  
+Example 2:  
+A graph that is formed based on the movement of the horse pawns in a chess game. We can think of the tiles on chess as vertices of the graph, as well as an edge connecting 2 tiles if the tile can be visited by performing the pawn move. (Figure C)  
+2. A graph with an edge that follows a rule  
+Example:  
+A graph with N vertices ([1..N]) where there is an edge connecting $i$ and $j$ if $(i+j)$ is prime. (Figure D)  
