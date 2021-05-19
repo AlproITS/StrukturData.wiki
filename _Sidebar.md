@@ -29,7 +29,7 @@
 - [Melangkah Menuju C++](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Melangkah-Menuju-C++)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-Heading-Towards-C-Plus-Plus)
 - [Standard Template Library Container](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(STL-Container)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-STL-Containers)
 - [Pengenalan Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Pengenalan-Graf)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-Knowing-Graphs)
-- [Traversal Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Graph-Traversal))
+- [Traversal Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-Graph-Traversal)
 
 **Modul 5**
 - [Aplikasi BFS dan DFS](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS))
