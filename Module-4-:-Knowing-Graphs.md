@@ -26,7 +26,7 @@ There are 3 ways that are often used to represent a graph, namely
 We can represent a graph using a 2-dimensional array `Adjmat [V][V]` where AdjMat [i][j] is 1 if there is a _edge_ connecting _vertex_ i and _vertex_ j and 0 if it doesn't exist. The value of AdjMat[i][j] can also be _weight_ from a _edge_ to _weighted_ graph.
 For example, the adjacency matrix for the graph in the example is as follows:
 
-`` txt
+``txt
 0 1 0 0 1 0
 1 0 1 0 1 0
 0 1 0 1 0 0
@@ -39,7 +39,7 @@ For example, the adjacency matrix for the graph in the example is as follows:
 The main problem with using an adjacency matrix is ​​that it consumes as much as $V^2$ of memory for a graph with as many vertices as $V$ so it is not possible for a large graph.
 The solution to this problem is to use the _Adjacency List_. The idea of ​​representing using the _Adjacency List_ is to simply keep a list of other vertices that have an edge connected to a vertex. The implementation can be done using a vector like the following:
 
-`` cpp
+``cpp
 vector<int>adjList [V];
 // insert edge a-b
 adjList[a].push_back(b);
@@ -49,7 +49,7 @@ adjList[b].push_back(a);
 for _weighted_ graph we can use `pair <int,int>` as content of _Adjacency List_ to store adjacent _vertex_ and their weight.
 Here's an implementation for a _weighted_ graph:
 
-`` cpp
+``cpp
 vector <pair <int,int>>adjList[V];
 // inserts edge a-b with weight c
 adjList[a].push_back (make_pair(b,c));
@@ -63,7 +63,7 @@ The idea of ​​representing a graph using this method is to save all the exis
 The implementation can use a struct containing the vertex at the end of the edge and its weight. Another alternative if lazy creates a struct is to use a `pair <pair <int,int>,int>` to store the required information.
 Examples of implementation are as follows:
 
-`` cpp
+``cpp
 vector <pair<pair<int,int>,int>> edgeList;
 
 // inserts edge a-b with weight c
