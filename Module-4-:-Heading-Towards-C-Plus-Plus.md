@@ -1,4 +1,4 @@
-# Melangkah menuju C++
+# Heading Towards C++
 
 After 1 whole year of C, now we're going to learn about C++
 
