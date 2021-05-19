@@ -181,7 +181,7 @@ Operations on `std::map`:
 
 ## `std::set`
 
-### [Example of complete implementation of `std:: set`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/set.cpp)
+### [Example of complete implementation of `std::set`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/set.cpp)
 
 `std::set` is an **associative container** that holds elements in the form **key** - **value**, where the **value** is the **key**, so that each element is a unique element.
 Operations on `std::set`:
@@ -202,7 +202,7 @@ Operations on `std::set`:
 
 ## Policy-Based Data Structure (PBDS)
 
-### [Example of full PBDS implementation] (https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/PBDS.cpp)
+### [Example of full PBDS implementation](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/PBDS.cpp)
 
 More or less, this data structure functions the same as `std::set` but has additional functions, namely:
 
