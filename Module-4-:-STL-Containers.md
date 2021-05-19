@@ -115,3 +115,66 @@ Operations on `std::queue`:
 - `push ()` - Adds the element in the first position.
 - `pop ()` - Removes the element in the last position.
 - `swap ()` - Swaps all elements in a queue with all elements in another queue that have the same data type (size can be different).
+
+## `std::deque`
+
+### [Example of complete implementation of `std::deque`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/deque.cpp)
+
+Do you still remember [Deque] (https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Deque))?
+`std::deque` (**double-ended queue**) is a type of dynamic data structure that can add data or subtract data in both the start and end positions.
+Operations on `std::deque`:
+
+- `operator []` - Accesses the element at a specific position.
+- `at ()` - Access the element at a specific position while checking the deque size limit. Returns the same value as the `operator []`. The difference is when the index of the element to be accessed exceeds the deque size limit. On `at (),` the program will throw an `out_of_range` error when running. On the `operator []`, this causes an **undefined behavior**.
+- `front ()` - Accesses the first position element.
+- `back ()` - Accesses the element in the last position.
+- `begin ()` - An iterator for the start of the sequence.
+- `end ()` - An iterator for the element after the end of the sequence.
+- `size ()` - Get the number of elements.
+- `max_size ()` - Get the maximum number of elements that can be accommodated by deque.
+- `resize ()` - Resizes the deque to a specified number of elements. `resize ()` can also be accompanied by specifying a specific value, but it will not change an element that has a previous value (as opposed to `assign ()`).
+- `empty ()` - Checks whether the deque is empty or not. If deque size is 0, returns true. Otherwise, returns the value `false`.
+- `assign ()` - Set the deque size to be the number of certain elements with a certain value on all elements.
+- `push_front ()` - Adds the element in the first position.
+- `pop_front ()` - Removes the element in the first position.
+- `push_back ()` - Adds the element at the last position.
+- `pop_back ()` - Removes the element in the last position.
+- `insert ()` - Inserts a value at a specific position (or **range**).
+- `erase ()` - Deletes the value at a specific position (or **range**).
+- `clear ()` - Erases all elements, bringing the deque size to 0.
+- `swap ()` - Swaps all elements in a deque with all elements in another deque that have the same data type (sizes can be different).
+
+## `std::priority_queue`
+
+### [Example of complete implementation of `std::priority_queue`](https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/priority_queue.cpp)
+
+Do you still remember [Priority Queue](https://github.com/AlproITS/StrukturData/wiki/Modul-1-(Priority-Queue))?
+`std::priority_queue` is a type of dynamic data structure that can automatically accommodate elements in an ordered order **descending** (**default**, can be changed).
+Operations on `std::priority_queue`:
+
+- `top ()` - Accesses the first position element.
+- `size ()` - Get the number of elements.
+- `empty ()` - Checks whether the priority queue is empty or not. If the priority queue size is 0, returns true. Otherwise, returns the value `false`.
+- `push ()` - Adds the element in the first position.
+- `pop ()` - Removes the element in the last position.
+- `swap ()` - Swaps all elements in a priority queue with all elements in another priority queue that have the same data type (size can be different) .cpp)
+
+## `std::map`
+
+### [Example of complete implementation of `std::map`] (https://github.com/AlproITS/StrukturData/blob/master/For%20C%2B%2B/Standard%20Template%20Library/map.cpp)
+
+`std::map` is an **associative container** that holds elements in the form **key** - **value**.
+Operations on `std::map`:
+
+- `operator []` - Accesses the value of a key.
+- `begin ()` - An iterator for the start of the sequence.
+- `end ()` - An iterator for the element after the end of the sequence.
+- `size ()` - Get the number of elements.
+- `max_size ()` - Get the maximum number of elements the map can hold.
+- `empty ()` - Checks whether the map is empty or not. If map size is 0, returns true. Otherwise, returns the value `false`.
+- `insert ()` - Inserts a value at a specific position (or **range**).
+- `erase ()` - Deletes the value at a specific position (or **range**).
+- `clear ()` - Deletes all elements, bringing the map size to 0.
+- `swap ()` - Swap all elements on a map with all elements in another map that have the same data type (size can be different).
+- `find ()` - Finds elements by ** key **.
+- `count ()` - Finds the number of elements with the same value. 
