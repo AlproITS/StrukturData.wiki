@@ -44,7 +44,7 @@ MST = 37
 
 ***
 
-**To determine whether adding an edge causes a cycle, a disjoint set union (DSU) can be performed. ** The DSU will have an operation to join two sets, and it will be able to determine a specific set of elements. By finding the parent of the 2 sets that will be checked. If the 2 sets have the same parent, then adding an edge will result in a cycle. Therefore, edges are not added to the Spanning Tree.
+**To determine whether adding an edge causes a cycle, a disjoint set union (DSU) can be performed.** The DSU will have an operation to join two sets, and it will be able to determine a specific set of elements. By finding the parent of the 2 sets that will be checked. If the 2 sets have the same parent, then adding an edge will result in a cycle. Therefore, edges are not added to the Spanning Tree.
 
 - ### Find
     To search for the parent of a vertex, we can do it iteratively or recursively. This implementation uses recursive.
