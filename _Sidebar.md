@@ -32,6 +32,7 @@
 - [Traversal Graf](https://github.com/AlproITS/StrukturData/wiki/Modul-4-(Graph-Traversal)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-4-:-Graph-Traversal)
 
 **Modul 5**
-- [Aplikasi BFS dan DFS][IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS)) | [ENG] (https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Application-DFS-and-BFS)) 
+- [Aplikasi BFS dan DFS][IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS)) | [ENG] (https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Application-DFS-and-BFS))
+ 
 - [Minimum Spanning Tree](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
 - [Shortest Path](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Shortest-Path))
