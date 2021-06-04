@@ -2,7 +2,7 @@
 
 ## Shortest Path Problem
 
-**In graph problems, the Shortest Path Problem is a path finding of 2 vertices in a graph that has the minimum sum of weights. ** This problem can be solved easily using BFS if all edges have a weight of 1. However, in this problem, weight can be of any value. There are many implementations for solving the Shortest Path Problem, but what we will discuss now is *Dijkstra's Algorithm*.
+**In graph problems, the Shortest Path Problem is a path finding of 2 vertices in a graph that has the minimum sum of weights.** This problem can be solved easily using BFS if all edges have a weight of 1. However, in this problem, weight can be of any value. There are many implementations for solving the Shortest Path Problem, but what we will discuss now is *Dijkstra's Algorithm*.
 
 ## Djikstra's Algorithm
 
