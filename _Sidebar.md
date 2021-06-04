@@ -34,5 +34,5 @@
 **Modul 5**
 - Aplikasi BFS dan DFS [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Aplikasi-DFS-dan-BFS)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-5-(Application-DFS-and-BFS))
  
-- Minimum Spanning Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree))
+- Minimum Spanning Tree [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Minimum-Spanning-Tree)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-5-(Minimum-Spanning-Tree))
 - Shortest Path [IND](https://github.com/AlproITS/StrukturData/wiki/Modul-5-(Shortest-Path)) | [ENG](https://github.com/AlproITS/StrukturData/wiki/Module-5-(Shortest-Path))
