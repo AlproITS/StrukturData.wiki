@@ -1,30 +1,6 @@
 # Practice
 * ## Problem 1
-  Make a program to check whether a string is a palindrome or not by implementing the **Stack** data structure.
-  
-  **Input Example 1**
-  
-  <dl>
-    <pre>kasur_rusak</pre>
-  </dl>
-
-  **Output Example 1**
-  
-  <dl>
-    <pre>palindrom</pre>
-  </dl>
-
-  **Input Example 2**
-  
-  <dl>
-    <pre>macbook pro</pre>
-  </dl>
-
-  **Output Example 2**
-  
-  <dl>
-    <pre>mahal, eh bukan palindrom deh</pre>
-  </dl>
+  Modify the stack data structure to allow finding the smallest element with O(1) complexity.
 
 * ## Problem 2
   A TC Clinic is currently serving a queue of patients. Every patient has an **id** and an **urgency level** that are represented by a number. Make a program to simulate how the queue goes on that clinic!
@@ -58,3 +34,7 @@
 
 * ## Problem 3
   Modify the given Stack, Queue, Deque, and Priority Queue so that they can store a string with maximum of 100 characters.
+
+* ## Bonus Problem
+
+  [Codeforces - Move Brackets](https://codeforces.com/contest/1374/problem/C)
