@@ -2,6 +2,4 @@
 
 - ## Problem 1
 
-- ## Problem 2
-
-- ## Problem 3
+[SPOJ - SDITSBST](https://www.spoj.com/problems/SDITSBST/)
