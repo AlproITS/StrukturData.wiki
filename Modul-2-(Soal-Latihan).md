@@ -1,7 +1,5 @@
 # Soal Latihan
 
-- ## Soal 1
+## Soal 1
 
-- ## Soal 2
-
-- ## Soal 3
+[SPOJ - SDITSBST](https://www.spoj.com/problems/SDITSBST/)
