@@ -21,7 +21,7 @@ void dfs(int curVertex)
         // is the weight
         if (!visited[nextVertex]) // checks if not already visited
         {
-            dfs(adjList[curVert]);
+            dfs(adjList[nextVertex]);
             // do something
         }
     }
@@ -53,7 +53,7 @@ void bfs (int startNode)
             if (! visited[nextNode])
             {
                 q.push(nextNode);
-                vis[nextNode] = 1; // Look at this line for a trivia question
+                visited[nextNode] = 1; // Look at this line for a trivia question
             }
         }
     }
